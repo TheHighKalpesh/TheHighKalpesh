@@ -7,9 +7,7 @@ I enjoy building small projects, learning new technologies and improving my prog
 ## Languages & Tools
 
 - Python
-- C
 - Java (Basics)
-- JavaScript (Basics)
 - Git & GitHub
 
 ## Currently Learning
